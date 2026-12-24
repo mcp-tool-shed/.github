@@ -1,32 +1,33 @@
 <div align="center">
 
-<img src="logo.png" alt="MCP Tool Shed" width="160">
+<img src="logo.png" alt="MCP Tool Shed" width="180">
 
 # mcp-tool-shed
 
-**The back shed of MCP Tool Shop — weird contraptions, playful inventions, and left-field experiments that still pass their tests.**
+**Weird contraptions, playful inventions, and left-field experiments — built for the fun of it and tested like we mean it.**
 
 <p>
   <a href="https://mcptoolshop.com"><img src="https://img.shields.io/badge/Website-mcptoolshop.com-143628?style=flat-square&logo=google-chrome&logoColor=white" alt="Website"></a>
-  <a href="https://github.com/mcp-tool-shop-org"><img src="https://img.shields.io/badge/Main%20Shop-mcp--tool--shop--org-000000?style=flat-square&logo=github&logoColor=white" alt="MCP Tool Shop"></a>
-  <a href="https://github.com/dogfood-lab"><img src="https://img.shields.io/badge/Testing-dogfood--lab-3b82f6?style=flat-square&logo=github&logoColor=white" alt="Dogfood Lab"></a>
+  <a href="https://github.com/mcp-tool-shop-org"><img src="https://img.shields.io/badge/Shop-mcp--tool--shop--org-000000?style=flat-square&logo=github&logoColor=white" alt="MCP Tool Shop"></a>
+  <a href="https://github.com/dogfood-lab"><img src="https://img.shields.io/badge/Lab-dogfood--lab-3b82f6?style=flat-square&logo=github&logoColor=white" alt="Dogfood Lab"></a>
 </p>
 
 </div>
 
 ---
 
-## What's in the shed
+## Inside the shed
 
-Not every good idea belongs on the showroom floor. **MCP Tool Shed** is where we weld together strange contraptions, novelty MCP servers, playful side quests, and off-road experiments just to see if they fly.
+This is the invention bench behind [MCP Tool Shop](https://github.com/mcp-tool-shop-org) — a dedicated home for oddball MCP servers, miniature experiments, mechanical curiosities, and things built purely because the idea made us grin.
 
-Two house rules keep it fun:
-
-1. **Absurd premises, real tests.** Goofy on the outside, verified underneath — everything here still runs, passes CI, and ships clean.
-2. **Light ceremony.** No heavyweight release bureaucracy here. If a contraption turns out to be unexpectedly useful, it graduates to [mcp-tool-shop-org](https://github.com/mcp-tool-shop-org).
+- **Novelty with real wiring.** Goofy ideas deserve solid engineering. Every contraption here runs locally, ships with real tests, and actually does what it claims.
+- **Built to poke at.** Small, self-contained repos you can clone, break, remix, or steal parts from without wading through an enterprise manual.
+- **Same shop, different room.** [mcp-tool-shop-org](https://github.com/mcp-tool-shop-org) holds the flagship tools and research; [dogfood-lab](https://github.com/dogfood-lab) holds the testing harnesses; **mcp-tool-shed** is where the weird machines live.
 
 ---
 
-## Contraptions
+## On the workbench
 
-*First builds rolling off the workbench soon.*
+| Contraption | What it does |
+| :--- | :--- |
+| *First build incoming* | Check back soon — the bench is warm. |
